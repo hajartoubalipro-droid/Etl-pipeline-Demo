@@ -1,0 +1,10 @@
+# ETL Pipeline Configuration
+# Swap db_url to postgresql://user:password@host:5432/dbname for production
+
+pipeline:
+  source: data/raw_sales.csv
+  db_url: sqlite:///output/sales.db   # local demo
+  # db_url: postgresql://user:pass@localhost:5432/sales  # production
+
+logging:
+  level: INFO
